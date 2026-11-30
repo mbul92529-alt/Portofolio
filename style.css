@@ -6,3 +6,49 @@
 .cert img{cursor:zoom-in;transition:transform .25s}.cert:hover img{transform:scale(1.025)}.image-viewer{position:fixed;inset:0;background:rgba(5,12,25,.92);z-index:100;display:none;align-items:center;justify-content:center;padding:5vw}.image-viewer.open{display:flex}.image-viewer img{max-width:min(100%,1100px);max-height:88vh;object-fit:contain;border-radius:5px;box-shadow:0 20px 80px #0008}.viewer-close{position:absolute;right:28px;top:18px;border:0;background:transparent;color:#fff;font-size:42px;cursor:pointer;line-height:1}.menu-btn{cursor:pointer}
 @media(max-width:760px){.project-card{grid-template-columns:1fr}.project-visual{min-height:250px}.project-info{padding:28px 24px}.image-viewer{padding:18px}.image-viewer img{max-height:82vh}}
 @media(prefers-reduced-motion:reduce){.cert img{transition:none}}
+
+/* ===== Portfolio Pro refinement ===== */
+:root{--navy:#09142b;--navy2:#122746;--blue:#79a9e2;--ink:#17243a;--muted:#68778d;--line:#e5eaf1;--surface:#f5f7fb}
+::selection{background:#c7dcf5;color:#10213d}
+:focus-visible{outline:3px solid #78a9e4;outline-offset:4px;border-radius:4px}
+.topbar{backdrop-filter:blur(16px);background:rgba(255,255,255,.94);box-shadow:0 8px 30px rgba(10,25,48,.035)}
+.brand{letter-spacing:.09em}
+.brand-mark{box-shadow:inset 0 0 0 4px #fff,0 3px 12px #10213d12}
+nav a{transition:color .2s ease}
+nav a:not(.nav-contact):hover{color:#4f80b7}
+.nav-contact{box-shadow:0 8px 18px #0b15301c;transition:transform .2s,background .2s}
+.nav-contact:hover{background:#203b62;transform:translateY(-2px)}
+.hero{isolation:isolate;background:radial-gradient(ellipse at 82% 45%,#1d3b62 0%,transparent 34%),linear-gradient(120deg,#09142b,#102343 72%,#142e50)}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.13;background-image:linear-gradient(rgba(255,255,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(90deg,transparent,#000)}
+.hero-copy{animation:rise-in .7s ease both}
+.portrait-wrap{animation:rise-in .85s .12s ease both}
+.portrait-card{border-radius:18px;padding:10px;box-shadow:0 35px 90px #02091780}
+.portrait-card img{border-radius:11px}
+.floating-tag{backdrop-filter:blur(12px);box-shadow:0 15px 35px #02091750}
+.section{scroll-margin-top:80px}
+.section-heading h2{letter-spacing:-.055em}
+.about-text p{font-size:14px}
+.timeline{position:relative}
+.timeline-item{transition:padding-left .22s ease}
+.timeline-item:hover{padding-left:10px}
+.timeline-content{min-width:0}
+.skill-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#fff,#fbfcfe)}
+.skill-card:after{content:"";position:absolute;width:110px;height:110px;right:-62px;top:-62px;border:1px solid #e8eef6;border-radius:50%;box-shadow:0 0 0 18px #f7f9fc}
+.skill-card:hover{box-shadow:0 18px 42px #142c4b12}
+.project-card{border-radius:14px;box-shadow:0 24px 70px #10213d0d}
+.project-visual{background:radial-gradient(circle at 50% 45%,#31567f,#101e37 70%)}
+.project-plant{font-size:120px}
+.project-info h3{letter-spacing:-.035em}
+.cert{box-shadow:0 5px 18px #142c4b06}
+.cert img{background:linear-gradient(135deg,#edf1f7,#f8f9fb)}
+.cert-caption{min-height:75px}
+.image-viewer{backdrop-filter:blur(8px)}
+.contact{position:relative;overflow:hidden;background:radial-gradient(ellipse at 90% 10%,#1d3a60 0%,transparent 40%),#09142b}
+.contact:after{content:"";position:absolute;right:-120px;bottom:-300px;width:560px;height:560px;border:1px solid #ffffff13;border-radius:50%;box-shadow:0 0 0 65px #ffffff08,0 0 0 130px #ffffff05;pointer-events:none}
+.contact-inner{position:relative;z-index:1}
+.contact-links a{transition:padding-left .2s ease}
+.contact-links a:hover{padding-left:8px}
+footer{border-top:1px solid #e9edf3}
+@keyframes rise-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:640px){.topbar{box-shadow:0 5px 20px #10213d0a}.hero:after{background-size:38px 38px}.timeline-item:hover{padding-left:0}.project-info h3{font-size:22px}.contact:after{opacity:.5}}
+@media(prefers-reduced-motion:reduce){.hero-copy,.portrait-wrap{animation:none}.timeline-item,.contact-links a{transition:none}}
