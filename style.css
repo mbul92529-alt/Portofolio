@@ -52,3 +52,7 @@ footer{border-top:1px solid #e9edf3}
 @keyframes rise-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:640px){.topbar{box-shadow:0 5px 20px #10213d0a}.hero:after{background-size:38px 38px}.timeline-item:hover{padding-left:0}.project-info h3{font-size:22px}.contact:after{opacity:.5}}
 @media(prefers-reduced-motion:reduce){.hero-copy,.portrait-wrap{animation:none}.timeline-item,.contact-links a{transition:none}}
+
+.skip-link{position:fixed;top:10px;left:10px;z-index:200;padding:11px 15px;background:#fff;color:#10213d;border:1px solid #dce5f0;border-radius:6px;transform:translateY(-160%);transition:transform .2s}
+.skip-link:focus{transform:translateY(0)}
+nav a[aria-current="location"]{color:#234c7d;font-weight:700}
