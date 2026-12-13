@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mbul92529-alt.github.io/Portofolio/sitemap.xml
