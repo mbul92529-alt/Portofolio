@@ -39,3 +39,17 @@ setTheme(localStorage.getItem("portfolio-theme")||"light");
 setLanguage(localStorage.getItem("portfolio-language")||"id");
 document.getElementById("menuToggle").addEventListener("click",()=>document.querySelector(".nav-links").classList.toggle("open"));
 document.querySelectorAll(".nav-links a").forEach(a=>a.addEventListener("click",()=>document.querySelector(".nav-links").classList.remove("open")));
+
+/* Certificate preview modal */
+(()=>{
+ const modal=document.getElementById('certificateModal');
+ const preview=document.getElementById('certificateModalImage');
+ if(!modal||!preview)return;
+ const close=()=>{modal.classList.remove('open');modal.setAttribute('aria-hidden','true');preview.src='';document.body.style.overflow='';};
+ document.querySelectorAll('[data-certificate]').forEach(button=>button.addEventListener('click',()=>{
+  preview.src=button.dataset.certificate;modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+ }));
+ modal.querySelector('.certificate-modal-close')?.addEventListener('click',close);
+ modal.addEventListener('click',event=>{if(event.target===modal)close();});
+ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&modal.classList.contains('open'))close();});
+})();
